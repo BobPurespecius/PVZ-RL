@@ -1,0 +1,9 @@
+* text=auto eol=lf
+*.pt binary
+*.npz binary
+*.dll binary
+*.exe binary
+*.zip binary
+*.png binary
+runtime/licenses/** -text -diff
+*.cmd text eol=lf
